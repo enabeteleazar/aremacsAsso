@@ -1,3 +1,4 @@
+
 {
   "name": "my-first-evaluation",
   "private": true,
@@ -10,8 +11,9 @@
     "stop": "bash scripts/stop.sh"
   },
   "devDependencies": {
-    "jsdom": "^25.0.1",
+    "jsdom": "^31.0.1",
     "serve": "^14.2.8",
-    "vitest": "^2.1.8"
+    "vitest": "^5.1.2"
   }
 }
+
