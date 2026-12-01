@@ -1,0 +1,47 @@
+ INFO  Accepting connections at http://0.0.0.0:5194
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 GET /
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 Returned 200 in 41 ms
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 GET /style.css
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 Returned 200 in 8 ms
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 GET /pictures/logo.jpg
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 Returned 200 in 7 ms
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 GET /pictures/bandeau.webp
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 Returned 200 in 8 ms
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 GET /pictures/ESS.webp
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 Returned 200 in 7 ms
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 GET /pictures/ASSO-ENFANT.webp
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 GET /pictures/logo.jfif
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 Returned 200 in 15 ms
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 Returned 404 in 6 ms
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 GET /pictures/ASSO-TSHIRT-ROUGE.webp
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 GET /pictures/ASSO-EPICBIKE-300x300.webp
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 Returned 200 in 2 ms
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 Returned 200 in 2 ms
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 GET /pictures/favicon.ico
+ HTTP  12/1/2026 9:33:43 PM 100.68.179.19 Returned 200 in 2 ms
+ HTTP  12/1/2026 9:33:50 PM 100.68.179.19 GET /apple-touch-icon-precomposed.png
+ HTTP  12/1/2026 9:33:50 PM 100.68.179.19 Returned 404 in 3 ms
+ HTTP  12/1/2026 9:33:50 PM 100.68.179.19 GET /apple-touch-icon.png
+ HTTP  12/1/2026 9:33:50 PM 100.68.179.19 GET /favicon.ico
+ HTTP  12/1/2026 9:33:50 PM 100.68.179.19 Returned 404 in 3 ms
+ HTTP  12/1/2026 9:33:50 PM 100.68.179.19 Returned 404 in 5 ms
+ HTTP  12/1/2026 9:33:51 PM 100.68.179.19 GET /pictures/favicon.ico
+ HTTP  12/1/2026 9:33:51 PM 100.68.179.19 Returned 200 in 2 ms
+ HTTP  12/1/2026 9:33:53 PM 100.68.179.19 GET /apple-touch-icon-240x240-precomposed.png
+ HTTP  12/1/2026 9:33:53 PM 100.68.179.19 Returned 404 in 4 ms
+ HTTP  12/1/2026 9:33:53 PM 100.68.179.19 GET /apple-touch-icon-240x240-precomposed.png
+ HTTP  12/1/2026 9:33:53 PM 100.68.179.19 Returned 404 in 6 ms
+ HTTP  12/1/2026 9:33:53 PM 100.68.179.19 GET /apple-touch-icon-240x240.png
+ HTTP  12/1/2026 9:33:53 PM 100.68.179.19 Returned 404 in 3 ms
+ HTTP  12/1/2026 9:33:53 PM 100.68.179.19 GET /apple-touch-icon.png
+ HTTP  12/1/2026 9:33:53 PM 100.68.179.19 Returned 404 in 2 ms
+ HTTP  12/1/2026 9:33:53 PM 100.68.179.19 GET /apple-touch-icon.png
+ HTTP  12/1/2026 9:33:53 PM 100.68.179.19 Returned 404 in 2 ms
+ HTTP  12/1/2026 9:33:53 PM 100.68.179.19 GET /apple-touch-icon-240x240.png
+ HTTP  12/1/2026 9:33:53 PM 100.68.179.19 Returned 404 in 2 ms
+ HTTP  12/1/2026 9:33:53 PM 100.68.179.19 GET /apple-touch-icon.png
+ HTTP  12/1/2026 9:33:53 PM 100.68.179.19 Returned 404 in 3 ms
+ HTTP  12/1/2026 9:33:54 PM 100.68.179.19 GET /apple-touch-icon.png
+ HTTP  12/1/2026 9:33:54 PM 100.68.179.19 Returned 404 in 3 ms
+
+ INFO  Gracefully shutting down. Please wait...

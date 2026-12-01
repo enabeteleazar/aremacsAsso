@@ -4,10 +4,14 @@
   "version": "1.1.0",
   "type": "module",
   "scripts": {
-    "test": "vitest run"
+    "test": "vitest run",
+    "dev": "serve . -l tcp://0.0.0.0:5183",
+    "start": "bash scripts/start.sh",
+    "stop": "bash scripts/stop.sh"
   },
   "devDependencies": {
     "jsdom": "^25.0.1",
+    "serve": "^14.2.8",
     "vitest": "^2.1.8"
   }
 }
